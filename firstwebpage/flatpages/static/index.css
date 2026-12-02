@@ -1,0 +1,29 @@
+body {
+    background: #1abc9c; 
+    font-family: Tahoma, Arial, sans-serif; 
+    color: #333;
+}
+h1 {
+    font-family: "Times New Roman", serif; /* Шрифт с засечками */
+}
+table {
+    border-collapse: collapse;
+    width: 100%; /* Ширина таблицы на 100% экрана */
+}
+p, h4 {
+    font-size: 20px; 
+    margin-bottom: 0;
+}
+h4 {
+    font-size: 16px; /* Измененный размер шрифта h4 */
+}
+ul, ol {
+    margin: 0;
+}
+table tr td {
+    padding: 5px;
+}
+img {
+    height: 30px; /* Высота картинки 30px */
+    width: auto;
+}
